@@ -1,0 +1,68 @@
+import { WeddingConfig } from "../types";
+
+export const weddingData: WeddingConfig = {
+  groomName: "Somesh",
+  brideName: "Anjana",
+  weddingDate: "2026-12-09T18:00:00+05:30",
+  city: "Patna",
+  familyBlessings: [
+    {
+      relation: "Grandparents",
+      names: "Late Kardhani Prasad & Late Surya Devi",
+    },
+    {
+      relation: "Parents",
+      names: "Ajay Kumar & Minu Kumari",
+    },
+  ],
+  events: [
+    {
+      slug: "haldi",
+      nameHindi: "हल्दी",
+      nameEnglish: "Haldi",
+      date: "Tuesday, December 8th 2026",
+      time: "10am Onwards",
+      venue: "Our Home, Patna",
+      mapsUrl: "https://maps.google.com/?q=Patna+Bihar",
+      imageUrl: "/eventsimg/haldi.jpeg",
+    },
+    {
+      slug: "sangeet",
+      nameHindi: "संगीत",
+      nameEnglish: "Sangeet",
+      date: "Tuesday, December 8th 2026",
+      time: "7pm Onwards",
+      venue: "Our Home, Patna",
+      mapsUrl: "https://maps.google.com/?q=Patna+Bihar",
+      imageUrl: "/eventsimg/sangeet.jpeg",
+    },
+    {
+      slug: "mehendi",
+      nameHindi: "मेहंदी",
+      nameEnglish: "Mehndi",
+      date: "Tuesday, December 8th 2026",
+      time: "4pm Onwards",
+      venue: "Our Home, Patna",
+      mapsUrl: "https://maps.app.goo.gl/nBMHvTGGJY9ED2PT9",
+      imageUrl: "/eventsimg/mehndi.jpeg",
+    },
+    {
+      slug: "vivah",
+      nameHindi: "विवाह",
+      nameEnglish: "Wedding",
+      date: "Wednesday, December 9th 2026",
+      time: "7pm Onwards",
+      venue: "Secret Medows, Patna",
+      mapsUrl: "https://maps.app.goo.gl/nBMHvTGGJY9ED2PT9",
+      imageUrl: "/eventsimg/wedding.jpeg",
+    },
+  ],
+  hashtag: "#AnjanaSomesh",
+  instagramUrl: "https://instagram.com/explore/tags/anjanasomesh",
+  whatsappNumber: "919876543210",
+  musicUrl: "/audio/flute-music.mp3",
+  dresscode: "Ethnic wear preferred — Dhoti-kurta for men, Saree/Lehenga for ladies",
+  staffHotel: "Accommodation arranged near the venue",
+  parking: "Valet parking for all our guests will be available at the venue",
+  weather: "Cool winter weather — carry warm clothing",
+};
