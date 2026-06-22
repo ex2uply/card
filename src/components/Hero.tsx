@@ -1,36 +1,21 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 
 export default function Hero() {
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"],
-  });
-
-  const textY = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
-  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
-  const opacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
-  const paisleyScale = useTransform(scrollYProgress, [0, 1], [1, 1.3]);
-  const paisleyRotate = useTransform(scrollYProgress, [0, 1], [0, 10]);
 
   return (
     <section
-      ref={ref}
       className="relative h-[100dvh] w-full bg-[#FDFBF7] overflow-hidden flex flex-col items-center justify-center"
     >
       {/* Clean White/Cream Background */}
       <motion.div
-        style={{ y: bgY }}
         className="absolute inset-0 w-full h-[130%] -top-[15%] z-0"
       >
         <div className="absolute inset-0 bg-[#FDFBF7]" />
         
-        {/* Colorful Paisley vibrant stencil overlay — parallax */}
+        {/* Colorful Paisley vibrant stencil overlay */}
         <motion.div
-          style={{ scale: paisleyScale, rotate: paisleyRotate }}
           className="absolute inset-0 opacity-[0.1] pointer-events-none overflow-hidden"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -53,7 +38,6 @@ export default function Hero() {
 
       {/* Main Content Wrapper (Ganesha + Names) */}
       <motion.div
-        style={{ y: textY, opacity }}
         className="relative z-20 flex flex-col items-center justify-center text-center px-4 w-full h-full"
       >
         {/* Ganesha Logo */}
@@ -82,9 +66,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.8, ease: "easeOut" }}
-          className="font-english text-[#7A1D2D] text-7xl sm:text-8xl md:text-9xl lg:text-[10rem] leading-[0.85] tracking-wide"
+          className="font-hindi text-[#7A1D2D] text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[1.2] tracking-wide"
         >
-          Anjana
+          अंजना
         </motion.h1>
 
         <motion.div
@@ -104,9 +88,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.8, delay: 0.3, ease: "easeOut" }}
-          className="font-english text-[#7A1D2D] text-7xl sm:text-8xl md:text-9xl lg:text-[10rem] leading-[0.85] tracking-wide"
+          className="font-hindi text-[#7A1D2D] text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[1.2] tracking-wide"
         >
-          Somesh
+          सोमेश
         </motion.h1>
 
         {/* Date teaser */}

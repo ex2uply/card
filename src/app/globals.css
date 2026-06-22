@@ -1,3 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+
+@font-face {
+  font-family: 'AmsUttar';
+  src: url('/fonts/ams-uttar.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'KrutiDev';
+  src: url('/fonts/kruti.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MonsieurLaDoulaise';
+  src: url('/fonts/MonsieurLaDoulaise-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
